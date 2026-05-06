@@ -10,6 +10,7 @@ dependencies = [
     "langchain>=0.3",
     "langchain-anthropic>=0.3",
     "python-gitlab>=4.0",
+    "requests>=2.31",
     "gitpython>=3.1",
     "python-dotenv>=1.0",
     "click>=8.1",
