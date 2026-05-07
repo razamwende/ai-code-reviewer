@@ -1,0 +1,12 @@
+langchain>=0.3
+langchain-anthropic>=0.3
+python-gitlab>=4.0
+gitpython>=3.1
+python-dotenv>=1.0
+click>=8.1
+rich>=13.0
+pydantic>=2.0
+
+[dev]
+pytest>=8.0
+pytest-mock>=3.0
